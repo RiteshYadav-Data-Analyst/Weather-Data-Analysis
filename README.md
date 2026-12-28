@@ -2,9 +2,7 @@
 
 Analysis of six years of daily weather data (2018 to 2023) using **Pandas, NumPy and Matplotlib**.
 
-> **Note:** The dataset is AI-generated for practice, so the results apply only to this dataset. The code was written with the help of AI.
-
-**Colab notebook:** _paste your Colab link here_
+**Colab notebook:**https://colab.research.google.com/drive/141xyUj5rcTncYUHPpfbaQcNUuGPJbsKm?usp=sharing
 
 ---
 
@@ -87,29 +85,6 @@ Raw weather data cannot be understood by just looking at it. It has missing valu
 - The dataset is synthetic, not real weather data.
 - The rise in yearly average temperature (about 0.5 °C) is too small to call a real trend.
 - "Extreme" days are defined by percentiles, so they are relative to this dataset and not a fixed standard.
-
-## Project files
-```
-weather-data-analysis/
-├── Weather_Analysis_Simple.ipynb   # main notebook
-├── weather.csv                     # dataset
-├── requirements.txt                # libraries needed
-├── images/                         # charts used in this README
-└── README.md
-```
-
-## How to run
-**On Google Colab**
-1. Upload `Weather_Analysis_Simple.ipynb` to Colab.
-2. Upload `weather.csv` using the Files icon on the left.
-3. Click **Runtime → Run all**.
-
-**On your computer**
-```
-pip install -r requirements.txt
-jupyter notebook
-```
-Open the notebook and run all cells. Keep `weather.csv` in the same folder.
 
 ## Tools used
 Python, Pandas, NumPy, Matplotlib, Google Colab
