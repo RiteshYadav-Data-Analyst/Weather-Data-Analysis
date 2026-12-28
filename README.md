@@ -61,20 +61,15 @@ Raw weather data cannot be understood by just looking at it. It has missing valu
 
 ## Charts
 
-**Average temperature per year**
+1. **Average temperature per year**
 
-**Average temperature per month**
+2. **Average temperature per month**
 
-**Average daily precipitation by month**
+3. **Average daily precipitation by month**
 
-**Distribution of daily temperature** (two peaks, one for cooler months and one for warmer months)
+4. **Distribution of daily temperature** (two peaks, one for cooler months and one for warmer months)
 
-**Extreme temperature days**
-
-## Limitations
-- The dataset is synthetic, not real weather data.
-- The rise in yearly average temperature (about 0.5 °C) is too small to call a real trend.
-- "Extreme" days are defined by percentiles, so they are relative to this dataset and not a fixed standard.
+5. **Extreme temperature days**
 
 ## Tools used
 Python, Pandas, NumPy, Matplotlib, Google Colab
