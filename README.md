@@ -63,23 +63,13 @@ Raw weather data cannot be understood by just looking at it. It has missing valu
 
 **Average temperature per year**
 
-![Yearly temperature](images/1_yearly_temperature.png)
-
 **Average temperature per month**
-
-![Monthly temperature](images/2_monthly_temperature.png)
 
 **Average daily precipitation by month**
 
-![Precipitation by month](images/3_precipitation_by_month.png)
-
 **Distribution of daily temperature** (two peaks, one for cooler months and one for warmer months)
 
-![Temperature histogram](images/4_temperature_histogram.png)
-
 **Extreme temperature days**
-
-![Extreme days](images/5_extreme_days.png)
 
 ## Limitations
 - The dataset is synthetic, not real weather data.
